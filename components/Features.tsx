@@ -13,7 +13,7 @@ export default function Features() {
     {
       icon: Package,
       title: '100% Sustainable Packaging',
-      description: 'Every bottle, tube, and box is fully recyclable and biodegradable—because beautiful skin shouldn't cost the earth.',
+      description: 'Every bottle, tube, and box is fully recyclable and biodegradable—because beautiful skin shouldn\'t cost the earth.',
     },
     {
       icon: Shield,
