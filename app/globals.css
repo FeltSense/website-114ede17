@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #E06387;
+  --primary-light: #FCE8ED;
+  --primary-dark: #B33359;
+  --secondary: #7A955F;
+  --accent: #F08A1E;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
